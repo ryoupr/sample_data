@@ -1,0 +1,23 @@
+# ログファイル例
+# 形式: [日時] [レベル] [コンポーネント] メッセージ
+
+[2024-09-30 10:00:01] INFO [Application] アプリケーションが開始されました
+[2024-09-30 10:00:02] INFO [Database] データベース接続が確立されました (host: db.example.com:5432)
+[2024-09-30 10:00:05] INFO [Server] HTTPサーバーがポート8080で起動しました
+[2024-09-30 10:01:15] INFO [Auth] ユーザーログイン: user_id=12345, email=tanaka@example.com
+[2024-09-30 10:01:20] INFO [API] GET /api/users/12345 - 200 OK (処理時間: 45ms)
+[2024-09-30 10:02:33] WARN [Cache] キャッシュミス: key=user_profile_12345
+[2024-09-30 10:02:35] INFO [Database] クエリ実行: SELECT * FROM users WHERE id = 12345 (実行時間: 12ms)
+[2024-09-30 10:03:42] ERROR [Payment] 決済処理エラー: payment_id=PAY-789, error=insufficient_funds
+[2024-09-30 10:03:43] WARN [Notification] メール送信失敗の再試行: attempt=2/3, recipient=customer@example.com
+[2024-09-30 10:04:01] INFO [API] POST /api/orders - 201 Created (処理時間: 234ms)
+[2024-09-30 10:04:15] DEBUG [Validation] 入力バリデーション: field=email, value=***@***.com, result=valid
+[2024-09-30 10:05:22] WARN [Security] 不正なアクセス試行: IP=192.168.1.100, endpoint=/admin/users
+[2024-09-30 10:06:33] INFO [Batch] 日次バッチ処理開始: job=user_activity_summary
+[2024-09-30 10:08:45] INFO [Batch] 日次バッチ処理完了: processed=15,234 records, duration=2m12s
+[2024-09-30 10:09:12] ERROR [External] 外部API呼び出し失敗: service=payment_gateway, error=timeout
+[2024-09-30 10:09:15] INFO [Retry] 外部API再試行: service=payment_gateway, attempt=1/3
+[2024-09-30 10:10:01] INFO [Monitoring] システム状態: CPU=45%, Memory=68%, Disk=23%
+[2024-09-30 10:11:33] WARN [Performance] 処理時間超過: endpoint=/api/reports/heavy, duration=5.2s
+[2024-09-30 10:12:44] INFO [Auth] ユーザーログアウト: user_id=12345, session_duration=11m29s
+[2024-09-30 10:15:00] INFO [Health] ヘルスチェック実行: status=healthy, response_time=15ms

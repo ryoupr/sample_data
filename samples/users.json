@@ -1,0 +1,58 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "田中太郎",
+      "email": "tanaka@example.com",
+      "age": 28,
+      "department": "開発部",
+      "skills": ["JavaScript", "Python", "React"],
+      "active": true,
+      "created_at": "2023-01-15T09:30:00Z",
+      "address": {
+        "zip": "100-0001",
+        "prefecture": "東京都",
+        "city": "千代田区",
+        "street": "丸の内1-1-1"
+      }
+    },
+    {
+      "id": 2,
+      "name": "佐藤花子",
+      "email": "sato@example.com",
+      "age": 32,
+      "department": "マーケティング部",
+      "skills": ["SQL", "Excel", "Tableau"],
+      "active": true,
+      "created_at": "2022-11-20T14:15:00Z",
+      "address": {
+        "zip": "150-0002",
+        "prefecture": "東京都",
+        "city": "渋谷区",
+        "street": "渋谷2-2-2"
+      }
+    },
+    {
+      "id": 3,
+      "name": "鈴木一郎",
+      "email": "suzuki@example.com",
+      "age": 45,
+      "department": "営業部",
+      "skills": ["PowerPoint", "CRM", "営業戦略"],
+      "active": false,
+      "created_at": "2020-03-10T08:45:00Z",
+      "address": {
+        "zip": "530-0001",
+        "prefecture": "大阪府",
+        "city": "大阪市北区",
+        "street": "梅田3-3-3"
+      }
+    }
+  ],
+  "metadata": {
+    "total_count": 3,
+    "created_by": "システム管理者",
+    "version": "1.0",
+    "last_updated": "2024-09-30T10:00:00Z"
+  }
+}

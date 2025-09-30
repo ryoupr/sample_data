@@ -1,0 +1,65 @@
+# アプリケーション設定
+app:
+  name: "サンプルアプリケーション"
+  version: "1.2.3"
+  description: "YAMLサンプル用のアプリケーション設定ファイル"
+  
+# サーバー設定
+server:
+  host: "localhost"
+  port: 8080
+  ssl_enabled: false
+  timeout: 30
+  
+# データベース設定
+database:
+  host: "db.example.com"
+  port: 5432
+  name: "sample_db"
+  username: "db_user"
+  password: "secure_password"
+  connection_pool:
+    min_size: 5
+    max_size: 20
+    timeout: 10
+    
+# ログ設定
+logging:
+  level: "info"
+  format: "json"
+  outputs:
+    - type: "console"
+      enabled: true
+    - type: "file"
+      enabled: true
+      path: "/var/log/app.log"
+      max_size: "100MB"
+      max_files: 10
+      
+# 機能フラグ
+features:
+  user_registration: true
+  email_notifications: true
+  analytics: false
+  beta_features: false
+  
+# 外部サービス
+external_services:
+  - name: "payment_gateway"
+    url: "https://api.payment.example.com"
+    api_key: "pk_test_123456789"
+    timeout: 15
+  - name: "email_service"
+    url: "https://api.email.example.com"
+    api_key: "sk_live_987654321"
+    timeout: 10
+    
+# 環境固有設定
+environments:
+  development:
+    debug: true
+    cache_enabled: false
+  production:
+    debug: false
+    cache_enabled: true
+    cdn_url: "https://cdn.example.com"

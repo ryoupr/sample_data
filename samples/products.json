@@ -1,0 +1,95 @@
+{
+  "products": [
+    {
+      "id": "PROD-001",
+      "name": "ワイヤレスイヤホン",
+      "category": "電子機器",
+      "price": 12800,
+      "currency": "JPY",
+      "description": "高音質なワイヤレスイヤホン。ノイズキャンセリング機能付き。",
+      "specifications": {
+        "color": ["ブラック", "ホワイト", "ブルー"],
+        "battery_life": "24時間",
+        "connectivity": "Bluetooth 5.0",
+        "weight": "50g",
+        "waterproof": "IPX4"
+      },
+      "stock": 150,
+      "ratings": {
+        "average": 4.3,
+        "count": 287,
+        "distribution": {
+          "5": 125,
+          "4": 98,
+          "3": 45,
+          "2": 15,
+          "1": 4
+        }
+      },
+      "images": [
+        "https://example.com/images/earphones-black.jpg",
+        "https://example.com/images/earphones-white.jpg"
+      ],
+      "tags": ["ワイヤレス", "ノイズキャンセリング", "スポーツ"],
+      "release_date": "2024-01-15",
+      "manufacturer": {
+        "name": "TechSound株式会社",
+        "country": "日本",
+        "warranty": "1年間"
+      }
+    },
+    {
+      "id": "PROD-002",
+      "name": "スマートウォッチ",
+      "category": "ウェアラブル",
+      "price": 28900,
+      "currency": "JPY",
+      "description": "健康管理機能充実のスマートウォッチ。GPS搭載で運動記録も可能。",
+      "specifications": {
+        "color": ["シルバー", "ゴールド", "ブラック"],
+        "display": "1.4インチ有機EL",
+        "battery_life": "7日間",
+        "sensors": ["心拍数", "血中酸素", "GPS", "加速度"],
+        "waterproof": "5ATM"
+      },
+      "stock": 89,
+      "ratings": {
+        "average": 4.6,
+        "count": 156,
+        "distribution": {
+          "5": 89,
+          "4": 45,
+          "3": 18,
+          "2": 3,
+          "1": 1
+        }
+      },
+      "images": [
+        "https://example.com/images/smartwatch-silver.jpg",
+        "https://example.com/images/smartwatch-gold.jpg"
+      ],
+      "tags": ["健康管理", "GPS", "フィットネス", "スマート"],
+      "release_date": "2024-03-20",
+      "manufacturer": {
+        "name": "WearTech Inc.",
+        "country": "アメリカ",
+        "warranty": "2年間"
+      }
+    }
+  ],
+  "pagination": {
+    "current_page": 1,
+    "total_pages": 25,
+    "total_items": 500,
+    "items_per_page": 20
+  },
+  "filters": {
+    "categories": ["電子機器", "ウェアラブル", "ホーム&キッチン", "スポーツ"],
+    "price_ranges": [
+      { "min": 0, "max": 5000 },
+      { "min": 5000, "max": 15000 },
+      { "min": 15000, "max": 30000 },
+      { "min": 30000, "max": null }
+    ]
+  }
+}

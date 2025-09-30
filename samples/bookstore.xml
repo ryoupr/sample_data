@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bookstore>
+    <book id="1" category="技術書">
+        <title lang="ja">JavaScript入門</title>
+        <author>山田太郎</author>
+        <year>2023</year>
+        <price currency="JPY">3200</price>
+        <publisher>技術出版社</publisher>
+        <isbn>978-4-123456-78-9</isbn>
+        <description>初心者向けのJavaScript学習書です。基礎から応用まで幅広くカバーしています。</description>
+    </book>
+    <book id="2" category="ビジネス">
+        <title lang="ja">データ分析の実践</title>
+        <author>佐藤花子</author>
+        <year>2024</year>
+        <price currency="JPY">2800</price>
+        <publisher>ビジネス書房</publisher>
+        <isbn>978-4-987654-32-1</isbn>
+        <description>実際のビジネスシーンでのデータ分析手法を学べる実践的な書籍です。</description>
+    </book>
+    <book id="3" category="自己啓発">
+        <title lang="ja">効率的な学習法</title>
+        <author>鈴木一郎</author>
+        <year>2023</year>
+        <price currency="JPY">2400</price>
+        <publisher>学習出版</publisher>
+        <isbn>978-4-111222-33-4</isbn>
+        <description>科学的根拠に基づいた効率的な学習方法を紹介する書籍です。</description>
+    </book>
+</bookstore>
