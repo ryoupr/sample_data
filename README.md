@@ -32,10 +32,6 @@
 
 - **config.toml** - 設定ファイル（TOML形式）
 
-### SQL形式
-
-- **sample_database.sql** - データベース作成・データ挿入のSQLスクリプト
-
 ### ログ形式
 
 - **application.log** - 構造化されたアプリケーションログ
